@@ -1,0 +1,4 @@
+{
+	"x-goog-api-key": "$($geminiAPIKey)",
+	"Content-Type": "application/json"
+}

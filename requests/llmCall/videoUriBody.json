@@ -1,0 +1,75 @@
+{
+    "contents": [
+        {
+            "parts": [
+                {
+                    "file_data": {
+                        "mime_type": "video/mp4",
+                        "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/$($fileId)"
+                    }
+                },
+                {
+                    "text": "$($prompt)"
+                }
+            ]
+        }
+    ],
+    "generationConfig": {
+		"maxOutputTokens" : 1500,
+        "responseMimeType": "application/json",
+        "responseSchema": {
+            "type": "object",
+            "properties": {
+				"segmentsToRemove": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+						"properties": {
+							"beginFrame": {
+								"type": "integer",
+								"minimum": 0
+							},
+							"endFrame": {
+								"type": "integer",
+								"minimum": 0
+							}
+						},
+						"required": [
+							"beginFrame",
+							"endFrame"
+						]
+                    }
+                },
+				"segmentsToFastForward": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+						"properties": {
+							"beginFrame": {
+								"type": "integer",
+								"minimum": 0
+							},
+							"endFrame": {
+								"type": "integer",
+								"minimum": 0
+							},
+							"speedMultiplier": {
+								"type": "integer",
+								"minimum": -10,
+								"maximum": 10
+							}
+						},
+						"required": [
+							"beginFrame",
+							"endFrame",
+							"speedMultiplier"
+						]
+                    }
+                },
+				"transcription": {
+                    "type": "string"
+                }
+			}
+        }
+    }
+}

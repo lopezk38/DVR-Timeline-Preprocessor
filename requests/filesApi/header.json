@@ -1,0 +1,8 @@
+{
+	"x-goog-api-key": "$($geminiAPIKey)",
+	"X-Goog-Upload-Protocol": "resumable",
+	"X-Goog-Upload-Command": "start",
+	"X-Goog-Upload-Header-Content-Length": "$($fileSize)",
+	"X-Goog-Upload-Header-Content-Type": "$($mimeType)",
+	"Content-Type": "multipart/form-data; boundary=$($boundary)"
+}

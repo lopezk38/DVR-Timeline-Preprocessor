@@ -1,0 +1,9 @@
+api_key.txt
+cfg/api_key.txt
+api_key.json
+cfg/api_key.json
+cfg/nameMap.json
+bench data.txt
+log
+db.json
+*.fcpxml
